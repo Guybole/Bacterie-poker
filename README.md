@@ -1,5 +1,12 @@
 # La première bactérie informatique qui joue au poker
 
+> D'où vient la communication, la vie, le rapport entre le déchet et le sens ? Ce n'est pas encore
+> exploitable, mais ça fait au moins signe à quelqu'un d'autre, que je ne connais pas encore, qu'un
+> autre inconnu réfléchit aux mêmes questions que chaque enfant se pose un jour, et prend la
+> question au sérieux.
+>
+> Guy Nielsen
+
 De petits programmes qui ont faim, s'usent, se réparent, se copient avec des erreurs et meurent.
 On ne leur donne aucun but. On regarde ce qui apparaît.
 
